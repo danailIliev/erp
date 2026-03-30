@@ -1,0 +1,424 @@
+/* ========================================
+   DARK MODE THEME
+   Версия 1.0
+   ======================================== */
+
+/* Dark mode activated by .dark-mode class on <body> */
+
+body.dark-mode {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* ========== SIDEBAR ========== */
+body.dark-mode .sidebar {
+    background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+    border-right: 1px solid #334155;
+}
+
+body.dark-mode .sidebar-logo {
+    border-bottom: 1px solid #334155;
+}
+
+body.dark-mode .sidebar-user {
+    border-bottom: 1px solid #334155;
+}
+
+body.dark-mode .nav-group-label {
+    color: #94a3b8;
+}
+
+body.dark-mode .nav-item {
+    color: #cbd5e1;
+}
+
+body.dark-mode .nav-item:hover {
+    background: rgba(255,255,255,0.05);
+    color: #f1f5f9;
+}
+
+body.dark-mode .nav-item.active {
+    background: linear-gradient(90deg, rgba(245,158,11,0.3) 0%, transparent 100%);
+    color: #fbbf24;
+}
+
+/* ========== TOPBAR ========== */
+body.dark-mode .topbar {
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+}
+
+body.dark-mode .topbar-title {
+    color: #f1f5f9;
+}
+
+body.dark-mode .topbar-role {
+    background: linear-gradient(135deg, #334155 0%, #475569 100%);
+    color: #f1f5f9;
+}
+
+/* ========== CARDS ========== */
+body.dark-mode .card {
+    background: #1e293b;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+body.dark-mode .card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+body.dark-mode .card-header {
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+    color: #f1f5f9;
+}
+
+body.dark-mode .card-body {
+    background: #1e293b;
+    color: #e2e8f0;
+}
+
+/* ========== FORMS ========== */
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    background: #1e293b;
+    border-color: #f59e0b;
+    color: #f1f5f9;
+}
+
+body.dark-mode .form-control::placeholder {
+    color: #64748b;
+}
+
+body.dark-mode .form-label {
+    color: #cbd5e1;
+}
+
+/* ========== TABLES ========== */
+body.dark-mode .table {
+    color: #e2e8f0;
+}
+
+body.dark-mode .table thead th {
+    background: #0f172a;
+    border-bottom: 2px solid #334155;
+    color: #94a3b8;
+}
+
+body.dark-mode .table tbody td {
+    border-bottom: 1px solid #334155;
+}
+
+body.dark-mode .table tbody tr:hover {
+    background-color: rgba(245, 158, 11, 0.1);
+}
+
+body.dark-mode .table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(255,255,255,0.02);
+}
+
+/* ========== BUTTONS ========== */
+body.dark-mode .btn-secondary {
+    background: #334155;
+    border-color: #475569;
+    color: #f1f5f9;
+}
+
+body.dark-mode .btn-secondary:hover {
+    background: #475569;
+    border-color: #64748b;
+    color: #f1f5f9;
+}
+
+body.dark-mode .btn-outline-secondary {
+    border-color: #475569;
+    color: #cbd5e1;
+}
+
+body.dark-mode .btn-outline-secondary:hover {
+    background: #475569;
+    border-color: #64748b;
+    color: #f1f5f9;
+}
+
+/* ========== MODALS ========== */
+body.dark-mode .modal-content {
+    background: #1e293b;
+    border: 1px solid #334155;
+}
+
+body.dark-mode .modal-header {
+    background: #0f172a;
+    border-bottom: 1px solid #334155;
+}
+
+body.dark-mode .modal-title {
+    color: #f1f5f9;
+}
+
+body.dark-mode .modal-body {
+    background: #1e293b;
+    color: #e2e8f0;
+}
+
+body.dark-mode .modal-footer {
+    background: #0f172a;
+    border-top: 1px solid #334155;
+}
+
+body.dark-mode .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* ========== ALERTS ========== */
+body.dark-mode .alert-success {
+    background: #064e3b;
+    color: #a7f3d0;
+    border-left-color: #10b981;
+}
+
+body.dark-mode .alert-danger {
+    background: #7f1d1d;
+    color: #fecaca;
+    border-left-color: #ef4444;
+}
+
+body.dark-mode .alert-warning {
+    background: #78350f;
+    color: #fde68a;
+    border-left-color: #f59e0b;
+}
+
+body.dark-mode .alert-info {
+    background: #1e3a8a;
+    color: #bfdbfe;
+    border-left-color: #3b82f6;
+}
+
+/* ========== BADGES ========== */
+body.dark-mode .badge {
+    background: #334155;
+    color: #f1f5f9;
+}
+
+body.dark-mode .badge.bg-success {
+    background: #065f46 !important;
+}
+
+body.dark-mode .badge.bg-danger {
+    background: #991b1b !important;
+}
+
+body.dark-mode .badge.bg-warning {
+    background: #92400e !important;
+}
+
+body.dark-mode .badge.bg-info {
+    background: #1e40af !important;
+}
+
+/* ========== DROPDOWNS ========== */
+body.dark-mode .dropdown-menu {
+    background: #1e293b;
+    border: 1px solid #334155;
+}
+
+body.dark-mode .dropdown-item {
+    color: #e2e8f0;
+}
+
+body.dark-mode .dropdown-item:hover {
+    background: #334155;
+    color: #f1f5f9;
+}
+
+body.dark-mode .dropdown-divider {
+    border-color: #334155;
+}
+
+/* ========== AUTOCOMPLETE ========== */
+body.dark-mode .autocomplete-wrapper select {
+    background: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.dark-mode .autocomplete-input-wrapper input {
+    background: #0f172a;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.dark-mode .autocomplete-dropdown {
+    background: #1e293b;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+body.dark-mode .autocomplete-option {
+    color: #e2e8f0;
+}
+
+body.dark-mode .autocomplete-option:hover,
+body.dark-mode .autocomplete-option.selected {
+    background: #334155;
+    color: #f1f5f9;
+}
+
+/* ========== SCROLLBAR ========== */
+body.dark-mode ::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+    background: #475569;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
+
+/* ========== TEXT COLORS ========== */
+body.dark-mode .text-muted {
+    color: #94a3b8 !important;
+}
+
+body.dark-mode .text-dark {
+    color: #f1f5f9 !important;
+}
+
+body.dark-mode .text-body {
+    color: #e2e8f0 !important;
+}
+
+/* ========== BORDERS ========== */
+body.dark-mode .border,
+body.dark-mode .border-top,
+body.dark-mode .border-bottom,
+body.dark-mode .border-start,
+body.dark-mode .border-end {
+    border-color: #334155 !important;
+}
+
+/* ========== HR ========== */
+body.dark-mode hr {
+    border-color: #334155;
+    opacity: 1;
+}
+
+/* ========== LINKS ========== */
+body.dark-mode a {
+    color: #fbbf24;
+}
+
+body.dark-mode a:hover {
+    color: #f59e0b;
+}
+
+/* ========== LIST GROUP ========== */
+body.dark-mode .list-group-item {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.dark-mode .list-group-item:hover {
+    background: #334155;
+}
+
+/* ========== BREADCRUMB ========== */
+body.dark-mode .breadcrumb {
+    background: #1e293b;
+}
+
+body.dark-mode .breadcrumb-item {
+    color: #cbd5e1;
+}
+
+body.dark-mode .breadcrumb-item.active {
+    color: #94a3b8;
+}
+
+/* ========== PAGINATION ========== */
+body.dark-mode .page-link {
+    background: #1e293b;
+    border-color: #334155;
+    color: #cbd5e1;
+}
+
+body.dark-mode .page-link:hover {
+    background: #334155;
+    border-color: #475569;
+    color: #f1f5f9;
+}
+
+body.dark-mode .page-item.active .page-link {
+    background: #f59e0b;
+    border-color: #f59e0b;
+    color: white;
+}
+
+body.dark-mode .page-item.disabled .page-link {
+    background: #0f172a;
+    border-color: #334155;
+    color: #64748b;
+}
+
+/* ========== TOASTS ========== */
+body.dark-mode .toast-item {
+    background: #1e293b !important;
+    border-left-color: currentColor;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+    color: #e2e8f0 !important;
+}
+
+/* ========== DARK MODE TOGGLE ========== */
+.dark-mode-toggle {
+    position: relative;
+    width: 50px;
+    height: 26px;
+    background: #cbd5e1;
+    border-radius: 13px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border: none;
+    padding: 0;
+}
+
+.dark-mode-toggle::after {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.dark-mode-toggle.active {
+    background: #f59e0b;
+}
+
+.dark-mode-toggle.active::after {
+    transform: translateX(24px);
+}
+
+/* ========== SMOOTH TRANSITION ========== */
+body.dark-mode-transition,
+body.dark-mode-transition *,
+body.dark-mode-transition *::before,
+body.dark-mode-transition *::after {
+    transition: background-color 0.3s ease, 
+                border-color 0.3s ease, 
+                color 0.3s ease !important;
+}

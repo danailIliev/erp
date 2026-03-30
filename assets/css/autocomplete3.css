@@ -1,0 +1,169 @@
+/* ========== AUTOCOMPLETE DROPDOWN ========== */
+
+.autocomplete-wrapper {
+    position: relative;
+    display: block;
+    z-index: 100; /* Важно за стекинг */
+}
+
+.autocomplete-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.autocomplete-input-wrapper input {
+    flex: 1;
+    padding-right: 35px; /* Space for icon */
+}
+
+.autocomplete-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: auto;
+    cursor: pointer;
+    font-size: 10px;
+    color: #6c757d;
+    transition: transform 0.2s;
+    user-select: none;
+}
+
+.autocomplete-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: 300px;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #ced4da;
+    border-top: none;
+    border-radius: 0 0 0.375rem 0.375rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    z-index: 10000; /* МАКСИМАЛЕН z-index! */
+    display: none;
+}
+
+.autocomplete-dropdown.autocomplete-open {
+    display: block;
+}
+
+.autocomplete-option {
+    padding: 0.625rem 0.875rem;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.15s;
+    font-size: 15px;
+}
+
+.autocomplete-option:last-child {
+    border-bottom: none;
+}
+
+.autocomplete-option:hover {
+    background-color: #f8f9fa;
+}
+
+.autocomplete-option.autocomplete-selected {
+    background-color: #e9ecef;
+    font-weight: 500;
+}
+
+.autocomplete-no-results {
+    padding: 0.875rem;
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    cursor: default;
+}
+
+.autocomplete-no-results:hover {
+    background-color: transparent;
+}
+
+/* ========== PARENT CONTAINERS FIX ========== */
+
+/* Force visible overflow on parent containers */
+.autocomplete-wrapper,
+.form-group:has(.autocomplete-wrapper),
+.mb-3:has(.autocomplete-wrapper),
+.col-md-6:has(.autocomplete-wrapper),
+.card-body:has(.autocomplete-wrapper) {
+    overflow: visible !important;
+}
+
+/* Specific fix for card sections */
+.card {
+    overflow: visible !important;
+}
+
+.card-body {
+    overflow: visible !important;
+}
+
+/* Fix for Bootstrap row/col */
+.row {
+    overflow: visible !important;
+}
+
+.row > div,
+.row > [class*="col-"] {
+    overflow: visible !important;
+}
+
+/* Fix for form sections */
+[class*="step-"],
+.section,
+.panel,
+.form-section {
+    overflow: visible !important;
+}
+
+/* ========== SCROLLBAR STYLING ========== */
+
+.autocomplete-dropdown::-webkit-scrollbar {
+    width: 8px;
+}
+
+.autocomplete-dropdown::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.autocomplete-dropdown::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+.autocomplete-dropdown::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 768px) {
+    .autocomplete-dropdown {
+        max-height: 200px;
+    }
+}
+
+/* ========== FORCE Z-INDEX HIERARCHY ========== */
+
+/* Ensure dropdown is above everything except modals */
+.autocomplete-wrapper {
+    z-index: 100 !important;
+}
+
+.autocomplete-dropdown {
+    z-index: 10000 !important;
+}
+
+/* Bootstrap modal is 1050, we stay below that */
+.modal {
+    z-index: 10500 !important;
+}
+
+.modal-backdrop {
+    z-index: 10400 !important;
+}
